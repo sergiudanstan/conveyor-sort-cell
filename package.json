@@ -1,0 +1,22 @@
+{
+  "name": "conveyor-sort-cell",
+  "version": "0.1.0",
+  "private": true,
+  "description": "Browser demo of a conveyor + vision sorting cell: two Epson T3 SCARA robots picking from a moving belt (conveyor tracking), smart camera, pneumatic kicker flaps, live ISO 1219 diagram",
+  "license": "MIT",
+  "type": "module",
+  "scripts": {
+    "test": "node tests/run.mjs",
+    "test:perturb": "node tests/run.mjs --perturb",
+    "test:smoke": "node tests/smoke.mjs",
+    "components": "node tools/fetch_components.mjs",
+    "station": "node tools/build_station.mjs"
+  },
+  "devDependencies": {
+    "@gltf-transform/core": "4.5.1",
+    "@gltf-transform/extensions": "4.5.1",
+    "@gltf-transform/functions": "4.5.1",
+    "meshoptimizer": "1.3.0",
+    "playwright-core": "1.65.2"
+  }
+}

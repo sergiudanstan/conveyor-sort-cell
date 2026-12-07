@@ -1,0 +1,302 @@
+[
+  {
+    "file": "smart_camera_VC1.glb",
+    "title": "Smart camera",
+    "variant": "VC1",
+    "standard": "IEC 61131-2 I/O",
+    "licence": {
+      "name": "CC BY 4.0",
+      "url": "https://creativecommons.org/licenses/by/4.0/",
+      "attribution": "FabKit, https://fabkit.dev"
+    },
+    "url": "https://fabkit.dev/component.html?id=smart_camera&v=VC1"
+  },
+  {
+    "file": "camera_bracket_v2_S.glb",
+    "title": "Adjustable camera bracket",
+    "variant": "S",
+    "standard": "Catalogue (generic)",
+    "licence": {
+      "name": "CC BY 4.0",
+      "url": "https://creativecommons.org/licenses/by/4.0/",
+      "attribution": "FabKit, https://fabkit.dev"
+    },
+    "url": "https://fabkit.dev/component.html?id=camera_bracket_v2&v=S"
+  },
+  {
+    "file": "parallel_gripper_v2_20.glb",
+    "title": "Pneumatic parallel gripper",
+    "variant": "20",
+    "standard": "Catalogue pattern",
+    "licence": {
+      "name": "CC BY 4.0",
+      "url": "https://creativecommons.org/licenses/by/4.0/",
+      "attribution": "FabKit, https://fabkit.dev"
+    },
+    "url": "https://fabkit.dev/component.html?id=parallel_gripper_v2&v=20"
+  },
+  {
+    "file": "gripper_finger_v2_20-v_groove.glb",
+    "title": "Gripper finger",
+    "variant": "20-v_groove",
+    "standard": "Custom tooling",
+    "licence": {
+      "name": "CC BY 4.0",
+      "url": "https://creativecommons.org/licenses/by/4.0/",
+      "attribution": "FabKit, https://fabkit.dev"
+    },
+    "url": "https://fabkit.dev/component.html?id=gripper_finger_v2&v=20-v_groove"
+  },
+  {
+    "file": "cylinder_iso15552_32_S50.glb",
+    "title": "ISO 15552 cylinder",
+    "variant": "32_S50",
+    "standard": "ISO 15552",
+    "licence": {
+      "name": "CC BY 4.0",
+      "url": "https://creativecommons.org/licenses/by/4.0/",
+      "attribution": "FabKit, https://fabkit.dev"
+    },
+    "url": "https://fabkit.dev/component.html?id=cylinder_iso15552&v=32_S50"
+  },
+  {
+    "file": "rod_clevis_iso8140_v2_M10x1.25.glb",
+    "title": "Rod clevis ISO 8140",
+    "variant": "M10x1.25",
+    "standard": "ISO 8140",
+    "licence": {
+      "name": "CC BY 4.0",
+      "url": "https://creativecommons.org/licenses/by/4.0/",
+      "attribution": "FabKit, https://fabkit.dev"
+    },
+    "url": "https://fabkit.dev/component.html?id=rod_clevis_iso8140_v2&v=M10x1.25"
+  },
+  {
+    "file": "valve_52_iso15407_v2_18-S.glb",
+    "title": "ISO 15407 5/2 valve",
+    "variant": "18-S",
+    "standard": "ISO 15407-1",
+    "licence": {
+      "name": "CC BY 4.0",
+      "url": "https://creativecommons.org/licenses/by/4.0/",
+      "attribution": "FabKit, https://fabkit.dev"
+    },
+    "url": "https://fabkit.dev/component.html?id=valve_52_iso15407_v2&v=18-S"
+  },
+  {
+    "file": "valve_52_iso15407_v2_18-D.glb",
+    "title": "ISO 15407 5/2 valve",
+    "variant": "18-D",
+    "standard": "ISO 15407-1",
+    "licence": {
+      "name": "CC BY 4.0",
+      "url": "https://creativecommons.org/licenses/by/4.0/",
+      "attribution": "FabKit, https://fabkit.dev"
+    },
+    "url": "https://fabkit.dev/component.html?id=valve_52_iso15407_v2&v=18-D"
+  },
+  {
+    "file": "valve_manifold_iso15407_v2_18_S6.glb",
+    "title": "ISO 15407 valve manifold",
+    "variant": "18_S6",
+    "standard": "ISO 15407-1",
+    "licence": {
+      "name": "CC BY 4.0",
+      "url": "https://creativecommons.org/licenses/by/4.0/",
+      "attribution": "FabKit, https://fabkit.dev"
+    },
+    "url": "https://fabkit.dev/component.html?id=valve_manifold_iso15407_v2&v=18_S6"
+  },
+  {
+    "file": "valve_blank_plate_v2_18.glb",
+    "title": "ISO 15407 blanking plate",
+    "variant": "18",
+    "standard": "ISO 15407-1",
+    "licence": {
+      "name": "CC BY 4.0",
+      "url": "https://creativecommons.org/licenses/by/4.0/",
+      "attribution": "FabKit, https://fabkit.dev"
+    },
+    "url": "https://fabkit.dev/component.html?id=valve_blank_plate_v2&v=18"
+  },
+  {
+    "file": "flow_control_elbow_v2_G1-8-6.glb",
+    "title": "Flow control valve, elbow",
+    "variant": "G1-8-6",
+    "standard": "ISO 228-1",
+    "licence": {
+      "name": "CC BY 4.0",
+      "url": "https://creativecommons.org/licenses/by/4.0/",
+      "attribution": "FabKit, https://fabkit.dev"
+    },
+    "url": "https://fabkit.dev/component.html?id=flow_control_elbow_v2&v=G1-8-6"
+  },
+  {
+    "file": "silencer_v2_G1-8.glb",
+    "title": "Exhaust silencer",
+    "variant": "G1-8",
+    "standard": "ISO 228-1",
+    "licence": {
+      "name": "CC BY 4.0",
+      "url": "https://creativecommons.org/licenses/by/4.0/",
+      "attribution": "FabKit, https://fabkit.dev"
+    },
+    "url": "https://fabkit.dev/component.html?id=silencer_v2&v=G1-8"
+  },
+  {
+    "file": "frl_unit_v2_G1-4.glb",
+    "title": "FRL unit",
+    "variant": "G1-4",
+    "standard": "ISO 228-1",
+    "licence": {
+      "name": "CC BY 4.0",
+      "url": "https://creativecommons.org/licenses/by/4.0/",
+      "attribution": "FabKit, https://fabkit.dev"
+    },
+    "url": "https://fabkit.dev/component.html?id=frl_unit_v2&v=G1-4"
+  },
+  {
+    "file": "quick_plug_iso6150_v2_G1-4.glb",
+    "title": "Quick-coupling plug ISO 6150 B",
+    "variant": "G1-4",
+    "standard": "ISO 6150 B",
+    "licence": {
+      "name": "CC BY 4.0",
+      "url": "https://creativecommons.org/licenses/by/4.0/",
+      "attribution": "FabKit, https://fabkit.dev"
+    },
+    "url": "https://fabkit.dev/component.html?id=quick_plug_iso6150_v2&v=G1-4"
+  },
+  {
+    "file": "safety_light_curtain_v2_TX-450.glb",
+    "title": "Safety light curtain Type 4",
+    "variant": "TX-450",
+    "standard": "IEC 61496",
+    "licence": {
+      "name": "CC BY 4.0",
+      "url": "https://creativecommons.org/licenses/by/4.0/",
+      "attribution": "FabKit, https://fabkit.dev"
+    },
+    "url": "https://fabkit.dev/component.html?id=safety_light_curtain_v2&v=TX-450"
+  },
+  {
+    "file": "safety_light_curtain_v2_RX-450.glb",
+    "title": "Safety light curtain Type 4",
+    "variant": "RX-450",
+    "standard": "IEC 61496",
+    "licence": {
+      "name": "CC BY 4.0",
+      "url": "https://creativecommons.org/licenses/by/4.0/",
+      "attribution": "FabKit, https://fabkit.dev"
+    },
+    "url": "https://fabkit.dev/component.html?id=safety_light_curtain_v2&v=RX-450"
+  },
+  {
+    "file": "profile_slot8_v2_40x80_L1000.glb",
+    "title": "Slot-8 aluminium profile",
+    "variant": "40x80_L1000",
+    "standard": "Slot 8 series (industry)",
+    "licence": {
+      "name": "CC BY 4.0",
+      "url": "https://creativecommons.org/licenses/by/4.0/",
+      "attribution": "FabKit, https://fabkit.dev"
+    },
+    "url": "https://fabkit.dev/component.html?id=profile_slot8_v2&v=40x80_L1000"
+  },
+  {
+    "file": "profile_slot8_v2_40x40_L1000.glb",
+    "title": "Slot-8 aluminium profile",
+    "variant": "40x40_L1000",
+    "standard": "Slot 8 series (industry)",
+    "licence": {
+      "name": "CC BY 4.0",
+      "url": "https://creativecommons.org/licenses/by/4.0/",
+      "attribution": "FabKit, https://fabkit.dev"
+    },
+    "url": "https://fabkit.dev/component.html?id=profile_slot8_v2&v=40x40_L1000"
+  },
+  {
+    "file": "control_cabinet_v2_600x1000x350.glb",
+    "title": "Floor-standing control cabinet",
+    "variant": "600x1000x350",
+    "standard": "IEC 62208",
+    "licence": {
+      "name": "CC BY 4.0",
+      "url": "https://creativecommons.org/licenses/by/4.0/",
+      "attribution": "FabKit, https://fabkit.dev"
+    },
+    "url": "https://fabkit.dev/component.html?id=control_cabinet_v2&v=600x1000x350"
+  },
+  {
+    "file": "main_isolator_v2_3P-25A.glb",
+    "title": "Main switch-disconnector 3P 25 A",
+    "variant": "3P-25A",
+    "standard": "IEC 60947-3",
+    "licence": {
+      "name": "CC BY 4.0",
+      "url": "https://creativecommons.org/licenses/by/4.0/",
+      "attribution": "FabKit, https://fabkit.dev"
+    },
+    "url": "https://fabkit.dev/component.html?id=main_isolator_v2&v=3P-25A"
+  },
+  {
+    "file": "mcb_3p_v2_C16.glb",
+    "title": "Miniature circuit breaker 3P",
+    "variant": "C16",
+    "standard": "IEC 60898-1",
+    "licence": {
+      "name": "CC BY 4.0",
+      "url": "https://creativecommons.org/licenses/by/4.0/",
+      "attribution": "FabKit, https://fabkit.dev"
+    },
+    "url": "https://fabkit.dev/component.html?id=mcb_3p_v2&v=C16"
+  },
+  {
+    "file": "mpcb_v2_1-1.6A.glb",
+    "title": "Motor protection circuit breaker",
+    "variant": "1-1.6A",
+    "standard": "IEC 60947-2",
+    "licence": {
+      "name": "CC BY 4.0",
+      "url": "https://creativecommons.org/licenses/by/4.0/",
+      "attribution": "FabKit, https://fabkit.dev"
+    },
+    "url": "https://fabkit.dev/component.html?id=mpcb_v2&v=1-1.6A"
+  },
+  {
+    "file": "contactor_v2_9A-24VDC.glb",
+    "title": "Motor contactor",
+    "variant": "9A-24VDC",
+    "standard": "IEC 60947-4-1",
+    "licence": {
+      "name": "CC BY 4.0",
+      "url": "https://creativecommons.org/licenses/by/4.0/",
+      "attribution": "FabKit, https://fabkit.dev"
+    },
+    "url": "https://fabkit.dev/component.html?id=contactor_v2&v=9A-24VDC"
+  },
+  {
+    "file": "psu_24v_3ph_v2_10A.glb",
+    "title": "24 V DC power supply, 3-phase",
+    "variant": "10A",
+    "standard": "IEC 61204-7",
+    "licence": {
+      "name": "CC BY 4.0",
+      "url": "https://creativecommons.org/licenses/by/4.0/",
+      "attribution": "FabKit, https://fabkit.dev"
+    },
+    "url": "https://fabkit.dev/component.html?id=psu_24v_3ph_v2&v=10A"
+  },
+  {
+    "file": "plc_compact_v2_16DI-16DO-8DI.glb",
+    "title": "Compact PLC",
+    "variant": "16DI-16DO-8DI",
+    "standard": "IEC 61131-2",
+    "licence": {
+      "name": "CC BY 4.0",
+      "url": "https://creativecommons.org/licenses/by/4.0/",
+      "attribution": "FabKit, https://fabkit.dev"
+    },
+    "url": "https://fabkit.dev/component.html?id=plc_compact_v2&v=16DI-16DO-8DI"
+  }
+]

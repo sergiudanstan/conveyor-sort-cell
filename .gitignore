@@ -1,0 +1,6 @@
+node_modules/
+.DS_Store
+# downloaded FabKit parts: `npm run components` fetches them again; SOURCES.json stays for attribution
+assets/components/*.glb
+assets/components/*.json
+!assets/components/SOURCES.json
