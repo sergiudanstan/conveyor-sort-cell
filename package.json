@@ -1,6 +1,6 @@
 {
   "name": "conveyor-sort-cell",
-  "version": "0.1.0",
+  "version": "0.1.1",
   "private": true,
   "description": "Browser demo of a conveyor + vision sorting cell: two Epson T3 SCARA robots picking from a moving belt (conveyor tracking), smart camera, pneumatic kicker flaps, live ISO 1219 diagram",
   "license": "MIT",
