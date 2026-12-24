@@ -1,5 +1,11 @@
 # Conveyor sorting cell — two Epson T3 robots, conveyor tracking, vision and pneumatic kickers
 
+[![CI](https://github.com/sergiudanstan/conveyor-sort-cell/actions/workflows/ci.yml/badge.svg)](https://github.com/sergiudanstan/conveyor-sort-cell/actions/workflows/ci.yml)
+[![CodeQL](https://github.com/sergiudanstan/conveyor-sort-cell/actions/workflows/codeql.yml/badge.svg)](https://github.com/sergiudanstan/conveyor-sort-cell/actions/workflows/codeql.yml)
+[![OpenSSF Scorecard](https://api.scorecard.dev/projects/github.com/sergiudanstan/conveyor-sort-cell/badge)](https://scorecard.dev/viewer/?uri=github.com/sergiudanstan/conveyor-sort-cell)
+[![License: MIT](https://img.shields.io/badge/License-MIT-blue.svg)](LICENSE)
+
+
 Interactive browser demo of a sorting cell on a 1.6 × 0.8 m table: mixed parts (brass bushings, aluminium caps, black POM rings, some
 with a defect) arrive on a **belt conveyor**; a **smart camera** classifies each one and measures its position; two pneumatic
 **kicker flaps** (ISO 15552 Ø32 × 50 on a rear pivot with an ISO 8140 rod clevis) send the POM rings and the rejects into their bins;
@@ -7,7 +13,23 @@ two **Epson T3-401S** robots pick the brass bushings and the aluminium caps **fr
 encoder) into their trays. Air and electrical views, live ISO 1219 diagram, P&ID, PLC / robot I/O, two SPEL+ listings with Epson
 conveyor-tracking commands, Sort tab, quiz, run log and five runs with faults.
 
-**Live:** https://sergiudanstan.github.io/conveyor-sort-cell/
+**[Launch the conveyor sorting demo](https://sergiudanstan.github.io/conveyor-sort-cell/)** · [Releases](https://github.com/sergiudanstan/conveyor-sort-cell/releases)
+
+> Educational browser simulation. The virtual machine vision, robot tracking, pneumatic/electrical drawings and PLC examples are model demonstrations, not physical commissioning or safety specifications.
+
+## Sorting workflow
+
+```mermaid
+flowchart LR
+  A[Mixed parts infeed] --> B[Simulated vision classification]
+  B --> C[Brass robot tray]
+  B --> D[Aluminium robot tray]
+  B --> E[POM bin]
+  B --> F[Rejects]
+  B --> G[Overflow]
+```
+
+## Quick start
 
 Locally: open `Open demo.command` (macOS), or run `python3 -m http.server 8799 --bind 127.0.0.1` in this folder and visit
 http://127.0.0.1:8799/. Tests: `npm ci --ignore-scripts && npm test && npm run test:smoke` (see CONTRIBUTING.md).
